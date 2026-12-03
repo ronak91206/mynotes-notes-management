@@ -169,7 +169,7 @@ Base path: `/api`. All routes return JSON with a consistent shape such as `{"suc
 ## 8. Starter repository structure
 
 ```text
-notehub-notes-management/
+mynotes-notes-management/
 ├── backend/
 │   ├── config/
 │   │   └── database.example.php
@@ -177,7 +177,7 @@ notehub-notes-management/
 │       ├── auth/
 │       └── notes/
 ├── database/
-│   └── notehub.sql
+│   └── mynotes.sql
 ├── docs/
 │   └── architecture.md
 ├── frontend/
