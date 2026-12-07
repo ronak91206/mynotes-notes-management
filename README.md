@@ -1,4 +1,3 @@
-
 # MyNotes – Notes Management Application
 
 MyNotes is a web-based Notes Management Application that allows users to register, log in, and manage their personal notes.
