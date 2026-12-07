@@ -1,31 +1,85 @@
-# MyNotes - Notes Management Application
 
-A small web application architecture and starter repository prepared for Web Development Internship Task 1.
+# MyNotes – Notes Management Application
 
-## Project overview
-MyNotes is designed to let registered users create, view, search, categorize, pin, edit, and delete their personal notes.
+MyNotes is a web-based Notes Management Application that allows users to register, log in, and manage their personal notes.
 
-## Planned technology stack
-- HTML, CSS, JavaScript
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
 - PHP
 - MySQL
-- XAMPP and phpMyAdmin
-- Git and GitHub
+- XAMPP
+- Thunder Client
 
-## Repository contents
-- `docs/architecture.md` - product idea, data models, API routes, frontend screens, security considerations, and architecture.
-- `database/mynotes.sql` - initial database schema.
-- `frontend/` - starter frontend location.
-- `backend/` - starter PHP backend location.
+## Main Features
 
-## Local setup (for later implementation tasks)
-1. Install XAMPP and start Apache and MySQL.
-2. Create a MySQL database by importing `database/mynotes.sql` through phpMyAdmin.
-3. Copy the project folder into the XAMPP `htdocs` directory.
-4. Configure local database credentials in a future `backend/config/database.php` file.
-5. Open the project through `http://localhost/mynotes-notes-management/frontend/`.
+- User Registration
+- User Login
+- Create Notes
+- View Notes
+- Update Notes
+- Delete Notes
+- Input Validation
+- Password Hashing
 
-> Note: Task 1 contains the architecture and starter structure. API implementation, frontend integration, testing, and deployment are planned for subsequent tasks.
+## Project Structure
 
-## Documentation
-Read [Architecture Document](docs/architecture.md).
+```text
+mynotes-notes-management/
+├── frontend/
+├── backend/
+│   ├── config/
+│   │   └── database.example.php
+│   └── api/
+│       ├── auth/
+│       │   ├── register.php
+│       │   └── login.php
+│       └── notes/
+│           ├── create.php
+│           ├── read.php
+│           ├── update.php
+│           └── delete.php
+├── database/
+│   └── mynotes.sql
+├── docs/
+├── .gitignore
+└── README.md
+
+```
+
+## Backend API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | api/auth/register.php | Register user |
+| POST | api/auth/login.php | Login user |
+| POST | api/notes/create.php | Create note |
+| GET | api/notes/read.php | View notes |
+| POST | api/notes/update.php | Update note |
+| POST | api/notes/delete.php | Delete note |
+
+## Database Setup
+
+1. Install XAMPP.
+2. Start Apache and MySQL.
+3. Open phpMyAdmin.
+4. Create a database named `mynotes`.
+5. Import `database/mynotes.sql`.
+6. Copy `backend/config/database.example.php` to `backend/config/database.php`.
+7. Configure your local database credentials.
+
+## API Testing
+
+The backend APIs are tested using Thunder Client in Visual Studio Code.
+
+## Project Status
+
+Task 2: Backend API and Database Development.
+
+## Developer
+
+Ronak Kumar
+
+GitHub: https://github.com/ronak91206
